@@ -6,3 +6,5 @@ The software can be divided into the following parts:
 * [O2 Physics](https://github.com/AliceO2Group/O2Physics)
 * [O2 DPG (simulations)](https://github.com/AliceO2Group/O2DPG)
 * [Quality Control](https://github.com/AliceO2Group/QualityControl)
+
+All the parts strictly require O2 to be installed as the base 
