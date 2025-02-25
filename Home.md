@@ -4,4 +4,5 @@ The following outline will be followed:
 
 * [[What is O2?]]
 * Accessing the O2 Software
+* Installation and Usage
 * Accessing data from the Grid
