@@ -3,6 +3,6 @@ Welcome to the SA-ALICE-O2 wiki! Here a summary will be provided on some of the 
 The following outline will be followed:
 
 * [[What is O2?]]
-* Accessing the O2 Software
+* Computing Account and Permissions
 * Installation and Usage
 * Accessing data from the Grid
