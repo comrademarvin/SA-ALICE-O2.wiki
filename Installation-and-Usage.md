@@ -1,0 +1,1 @@
+There are a variety of ways in which O2 can be installed, where the choice will depend on the usage requirements of the user.
