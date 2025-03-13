@@ -4,5 +4,7 @@ The following outline will be followed:
 
 * [[What is O2?]]
 * [[Computing Account and Certificate]]
-* Installation and Usage
+* Installation
+* Usage and Documentation
 * Accessing data from the Grid
+* Useful links
