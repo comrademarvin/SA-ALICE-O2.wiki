@@ -10,6 +10,8 @@ Once a computing account is obtained, this allows for the user to access a grid 
 
 The certificate can be uploaded to the browser to access sites like MonALISA.
 
-When running O2, it is also required to export the certificate and private key into the `~/.globus` directory (create it if it doesn't already exist), using the openssl commands - more detailed instructions can be found at [Get a Grid certificate](https://alice-doc.github.io/alice-analysis-tutorial/start/cert.html). This only has to be done once at the beginning, but will have to be repeated when the certificate expires. 
+When running O2, it is also required to export the certificate and private key into the `~/.globus` directory (create it if it doesn't already exist), using the openssl commands - more detailed instructions can be found at [Get a Grid certificate](https://alice-doc.github.io/alice-analysis-tutorial/start/cert.html). This only has to be done once for each system, but will have to be repeated when the certificate expires.
+
+Once this is successfully done, the `alien-token-init` command can be used within the O2 environment to gain a token to allow O2 access to the Grid/CCDB. The token has a short lifetime, so this needs to be repeated each time when loading the O2 environment. 
 
  
