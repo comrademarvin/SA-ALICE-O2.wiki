@@ -6,6 +6,10 @@ The first critical step is to have access to a CERN computing account. It is the
 
 2. Grid Certificate:
 
-Once a computing account is obtained, this allows for the user to access a grid certificate - can be downloaded at 
+Once a computing account is obtained, this allows for the user to access a grid certificate - can be downloaded at [Certificate Management ](https://ca.cern.ch/ca/). 
+
+The certificate can be uploaded to the browser to access sites like MonALISA.
+
+When running O2, it is also required to export the certificate and private key into the `~/.globus` directory (create it if it doesn't already exist), using the openssl commands - more detailed instructions can be found at [Get a Grid certificate](https://alice-doc.github.io/alice-analysis-tutorial/start/cert.html). This only has to be done once at the beginning, but will have to be repeated when the certificate expires. 
 
  
