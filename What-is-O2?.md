@@ -3,8 +3,8 @@ The Online-Offline (O2) software serves as a general purpose software framework 
 The software can be divided into the following parts:
 
 * [O2 Core](https://github.com/AliceO2Group/AliceO2)
-* [O2 Physics](https://github.com/AliceO2Group/O2Physics)
-* [O2 DPG (simulations)](https://github.com/AliceO2Group/O2DPG)
+* [O2 Physics](https://github.com/AliceO2Group/O2Physics) (Documentation: [O2 Physics Docs](https://aliceo2group.github.io/analysis-framework/docs/))
+* [O2 DPG (simulations)](https://github.com/AliceO2Group/O2DPG) (Documentation: [O2 Sim Docs](https://aliceo2group.github.io/simulation/))
 * [Quality Control](https://github.com/AliceO2Group/QualityControl)
 
 All of the parts strictly require O2 Core to be installed as the base. It is also highly recommended to install O2 Physics, as it is needed in most cases to access and analyse data. The other parts can be selectively installed based on specific usage requirements. 
