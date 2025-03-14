@@ -5,5 +5,5 @@ The following outline will be followed:
 * [[What is O2?]]
 * [[Computing Account and Certificate]]
 * [[Installation and Usage]]
-* [[Accessing data from the Grid]]
+* Accessing data from the Grid (Work in Progress)
 * Useful links
