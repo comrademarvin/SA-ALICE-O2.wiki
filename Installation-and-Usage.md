@@ -8,7 +8,7 @@ It is strongly recommend to fork the O2 github repositories (as linked in [[What
 
 The O2 framework is dependant on many libraries (such as ROOT, Pythia and GEANT) which need to be installed with the compatible versions. In principle, AliBuild should completely take care of this, but yet conflicts can arise during the installation process. Thus, when encountering errors during the installation process it is recommend to start by checking the list and versions of libraries installed on your machine - on MacOS this can be done with `brew list`.
 
-2. CVMFS
+2. CernVM File System (CVMFS)
 
 The CernVM File System (CVMFS) can be used to access daily precompiled builds of the O2 software. The easiest way to access CVMFS is through your [lxplus](https://lxplusdoc.web.cern.ch/) (via SSH) account - details can be found at [Precompiled O2](https://alice-doc.github.io/alice-analysis-tutorial/building/precomp.html). It is also possible to install CVMFS in a container, but this is not recommended for first time users - details for this can be found at [Container Images and CernVM-FS](https://cvmfs.readthedocs.io/en/stable/cpt-containers.html).
 
@@ -16,12 +16,12 @@ This method is especially useful when running simulations, as this only requires
   
 The is also a method of developing and running O2 Physics analysis tasks with CVMFS, without having to recompile O2 Physics - developed by Martin Vala. The repository and usage instructions can be found at [O2 Physics with CVMFS](https://gitlab.com/ndmspc/ndo2/#compilation-via-cvmfs).
 
-3. HPC
+3. High Performance Computing Cluster
 
-It is also possible to install O2 software on a High Performance Computing cluster environment - such as the UCT HPC or CHPC. Installation on the clusters needs to be done via containers such as Singularity or Docker - more details on using a singularity container for O2 installation can be found at (the example is for the UCT HPC specifically, but the usage of singularity should remain the same across HPC platforms). 
+It is also possible to install O2 software on a HPC cluster environment - such as the UCT HPC or CHPC. Installation on the clusters needs to be done via containers such as Singularity or Docker - more details on using a singularity container for O2 installation can be found at [O2 on the HPC](https://github.com/NNathanson/o2hpc) (the example is for the UCT HPC specifically, but the usage of singularity should remain the same across HPC platforms). A tutorial on using Singularity on a HPC environment can be found at [UL HPC Tutorial: HPC Containers with Singularity](https://ulhpc-tutorials.readthedocs.io/en/latest/containers/singularity/). 
 
-This method is not recommended for first time users, as there are many unexpected errors that can arise - such as library conflicts or storage  issues (O2 builds take up a lot of storage!).
+NB: This method is not recommended for first time users, as there are many unexpected errors that can arise - such as library conflicts or storage  issues (O2 builds take up a lot of storage!).
 
-
+4. Virtual Machine
 
 
