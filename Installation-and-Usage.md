@@ -12,6 +12,6 @@ The O2 framework is dependant on many libraries (such as ROOT, Pythia and GEANT)
 
 The CernVM File System (CVMFS) can be used to access daily precompiled builds of the O2 software. The easiest way to access CVMFS is through your lxplus account - details can be found at [Precompiled O2](https://alice-doc.github.io/alice-analysis-tutorial/building/precomp.html). It is also possible to install CVMFS in a container, but this is not recommended as a starting point - details for this can be found at [Container Images and CernVM-FS](https://cvmfs.readthedocs.io/en/stable/cpt-containers.html).
 
-This method is especially useful when running simulations, as
+This method is especially useful when running simulations, as this only requires the set-up of bash scripts - for which O2 does not need to be recompiled.
   
 
