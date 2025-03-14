@@ -8,10 +8,14 @@ It is strongly recommend to fork the O2 github repositories (as linked in [[What
 
 The O2 framework is dependant on many libraries (such as ROOT, Pythia and GEANT) which need to be installed with the compatible versions. In principle, AliBuild should completely take care of this, but yet conflicts can arise during the installation process. Thus, when encountering errors during the installation process it is recommend to start by checking the list and versions of libraries installed on your machine - on MacOS this can be done with `brew list`.
 
-2. CMFS
+2. CVMFS
 
-The CernVM File System (CVMFS) can be used to access daily precompiled builds of the O2 software. The easiest way to access CVMFS is through your [lxplus](https://lxplusdoc.web.cern.ch/) (via SSH) account - details can be found at [Precompiled O2](https://alice-doc.github.io/alice-analysis-tutorial/building/precomp.html). It is also possible to install CVMFS in a container, but this is not recommended as a starting point - details for this can be found at [Container Images and CernVM-FS](https://cvmfs.readthedocs.io/en/stable/cpt-containers.html).
+The CernVM File System (CVMFS) can be used to access daily precompiled builds of the O2 software. The easiest way to access CVMFS is through your [lxplus](https://lxplusdoc.web.cern.ch/) (via SSH) account - details can be found at [Precompiled O2](https://alice-doc.github.io/alice-analysis-tutorial/building/precomp.html). It is also possible to install CVMFS in a container, but this is not recommended for first time users - details for this can be found at [Container Images and CernVM-FS](https://cvmfs.readthedocs.io/en/stable/cpt-containers.html).
 
 This method is especially useful when running simulations, as this only requires the set-up and configuration of bash scripts - for which O2 does not need to be recompiled.
   
+The is also a method of developing and running O2 Physics analysis tasks with CVMFS, without having to recompile O2 Physics - developed by Martin Vala. The repository and usage instructions can be found at [O2 Physics with CVMFS](https://gitlab.com/ndmspc/ndo2/#compilation-via-cvmfs).
 
+3. HPC
+
+ 
