@@ -18,4 +18,10 @@ The is also a method of developing and running O2 Physics analysis tasks with CV
 
 3. HPC
 
- 
+It is also possible to install O2 software on a High Performance Computing cluster environment - such as the UCT HPC or CHPC. Installation on the clusters needs to be done via containers such as Singularity or Docker - more details on using a singularity container for O2 installation can be found at (the example is for the UCT HPC specifically, but the usage of singularity should remain the same across HPC platforms). 
+
+This method is not recommended for first time users, as there are many unexpected errors that can arise - such as library conflicts or storage  issues (O2 builds take up a lot of storage!).
+
+
+
+
