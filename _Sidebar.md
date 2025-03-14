@@ -3,3 +3,4 @@
 1. [[What is O2?]]
 2. [[Computing Account and Certificate]]
 3. [[Installation and Usage]]
+4. [[Accessing data from the Grid]]
