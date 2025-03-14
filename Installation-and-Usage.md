@@ -24,4 +24,8 @@ NB: This method is not recommended for first time users, as there are many unexp
 
 4. Virtual Machine
 
+In the case of using a Windows machine, the [Windows Subsystem for Linux (WSL)](https://learn.microsoft.com/en-us/windows/wsl/install) implementation can be used to launch a local Linux virtual machine environment. This is only recommended if your machine has more than 16GB of RAM and has a powerful CPU.
+
+A virtual machine environment can also be accessed on a cloud computing platform. NB: The SA-ALICE group has access to computing resources on the CHPC Sebowa Cloud Service, where some VM instances will be available to students that require a "local" build set-up - in the case where your personal machine is not powerful enough. Contact Stephan (ptgjak001@myuct.ac.za) if interested in using a VM.
+
 
