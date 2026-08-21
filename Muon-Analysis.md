@@ -23,6 +23,11 @@ This is not at all an extensive list. The configuration will highly depend on th
 
 The DQ Framework does also provide table-reader tasks to run on the derived data outputted by the table-maker. These also need to be configured properly depending on the requirement of the analysis - refer to the above links for further details.
 
-When you want more freedom to develop your own analysis workflow, you can manually write your own O2Physics analysis task to process the derived data from the table-maker. For this, you can find a bare-bones template analysis task here: [](). When developing your own task, it is highly recommended to refer to the [O2Physics code for PWG-DQ](https://github.com/AliceO2Group/O2Physics/tree/master/PWGDQ) for implementation specifics.
+When you want more freedom to develop your own analysis workflow, you can manually write your own O2Physics analysis task to process the derived data from the table-maker. For this, you can find a bare-bones template analysis task here: [O2 Muon Task Template](). When developing your own task, it is highly recommended to refer to the [O2Physics code for PWG-DQ](https://github.com/AliceO2Group/O2Physics/tree/master/PWGDQ) for implementation specifics.
 
 ## How to Run
+
+* Table-maker and table-reader:
+Can be configured and run either locally or on Hyperloop.
+Note: Since the table-maker is so widely used for analysis, there will be official productions where it is already run on large datasets - make use of this.
+
