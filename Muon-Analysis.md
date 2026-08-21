@@ -1,7 +1,6 @@
 # Tablemaker
 ## Overview
-The DQ Framework provides a useful family of tools for acquiring derived data in Run 3 - especially for Muon analysis.
-These are all called table-makers, which are extremely configurable and are meant to allow you to skim the large datasets down to only the useful components for your analysis - which are referred to as reduced tables.
+The DQ Framework provides a useful family of tools for acquiring derived data. These are all called table-makers, which are extremely configurable and are meant to allow you to skim the large datasets down to only the useful components for your analysis - which are referred to as reduced tables. When doing a muon analysis in Run 3, using the table-maker tools has become essential!
 
 This does not mean that it is simple to use, unfortunately...
 
@@ -22,7 +21,8 @@ This is not at all an extensive list. The configuration will highly depend on th
 
 ## Analysing Derived Data
 
-The DQ Framework does also provide table-reader tasks to run on the derived data outputted bu the table-maker. These also need to be configured properly depending on the requirement of the analysis.
+The DQ Framework does also provide table-reader tasks to run on the derived data outputted by the table-maker. These also need to be configured properly depending on the requirement of the analysis - refer to the above links for further details.
 
+When you want more freedom to develop your own analysis workflow, you can manually write your own O2Physics analysis task to process the derived data from the table-maker. For this, you can find a bare-bones template analysis task here: [](). When developing your own task, it is highly recommended to refer to the [O2Physics code for PWG-DQ](https://github.com/AliceO2Group/O2Physics/tree/master/PWGDQ) for implementation specifics.
 
 ## How to Run
