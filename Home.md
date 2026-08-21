@@ -6,4 +6,5 @@ The following outline will be followed:
 * [[Computing Account and Certificate]]
 * [[Installation and Usage]]
 * [[Accessing data from the Grid]]
+* [[Muon Analysis]]
 * [[Useful links]]
