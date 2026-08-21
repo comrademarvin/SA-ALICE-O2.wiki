@@ -29,5 +29,7 @@ When you want more freedom to develop your own analysis workflow, you can manual
 
 * Table-maker and table-reader:
 Can be configured and run either locally or on Hyperloop.
-Note: Since the table-maker is so widely used for analysis, there will be official productions where it is already run on large datasets - make use of this.
+Note: Since the table-maker is so widely used for analysis, there are official productions where it is already run on large datasets - use this to your advantage!
 
+* Custom O2Physics analysis task:
+When developing your own task, this will need to be done locally only. Once the task has been tested, presented on, and accepted by the experiment to be added to the O2Physics repository; then it will only be accessible to run on Hyperloop.
