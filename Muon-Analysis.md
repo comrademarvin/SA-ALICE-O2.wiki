@@ -1,7 +1,7 @@
 # Tablemaker
 ## Overview
 The DQ Framework provides a useful family of tools for acquiring derived data in Run 3 - especially for Muon analysis.
-These are all called table-makers, these are extremely configurable and are meant to allow you to skim the large datasets down to only the useful components for your analysis - which are referred to as reduced tables.
+These are all called table-makers, which are extremely configurable and are meant to allow you to skim the large datasets down to only the useful components for your analysis - which are referred to as reduced tables.
 
 This does not mean that it is simple to use, unfortunately...
 
@@ -21,4 +21,8 @@ The typical things that are configured in the table-maker:
 This is not at all an extensive list. The configuration will highly depend on the analysis and is non-trivial.
 
 ## Analysing Derived Data
-All via JSON added to the configuration of the task on hyperloop
+
+The DQ Framework does also provide table-reader tasks to run on the derived data outputted bu the table-maker. These also need to be configured properly depending on the requirement of the analysis.
+
+
+## How to Run
