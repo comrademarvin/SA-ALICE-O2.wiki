@@ -10,11 +10,15 @@ Here are some links to documentation to get started:
 * [Latest O2 analysis tutorial](https://indico.cern.ch/event/1574136/timetable/#b-629953-pwg-dq-pwg-dq-tutoria)
 * [PWG-DQ documentation](https://aliceo2group.github.io/analysis-framework/docs/advanced-specifics/pwgdq.html), for up to date information.
 * For fancy configuration see [here](https://indico.cern.ch/event/1511899/contributions/6362558/attachments/3009956/5307127/IArsene_O2DQ_2025Feb6.pdf).
+* [O2Physics code for PWG-DQ](https://github.com/AliceO2Group/O2Physics/tree/master/PWGDQ), for code-specific details.
 
+The typical things that are configured in the table-maker:
+* Event and Moun Cuts (NB).
+* Derived tables to be outputted.
+* QC Histograms
+* MC Signal definitions (only for MC datasets).
 
-* Cuts
-* MCSignal definitions
-* Histograms
+This is not at all an extensive list. The configuration will highly depend on the analysis and is non-trivial.
 
-## Analysis Derived Data
+## Analysing Derived Data
 All via JSON added to the configuration of the task on hyperloop
